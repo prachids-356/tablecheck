@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "TableCheck",
+    "slug": "tablecheck",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "bundleIdentifier": "com.tablecheck.app",
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "TableCheck uses your location to verify you are inside a cafe's 100m geofence without exposing your exact table.",
+        "NSCameraUsageDescription": "TableCheck uses the camera to scan table QR codes and capture screenshots for on-device auto-redaction.",
+        "NSPhotoLibraryUsageDescription": "TableCheck accesses your photos locally so on-device OCR/face blur can redact PII before sharing."
+      }
+    },
+    "android": {
+      "package": "com.tablecheck.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0E0C0A",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "CAMERA"
+      ],
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    }
+  }
+}
